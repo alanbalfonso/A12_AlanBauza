@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Título -->
+        <TextView
+            android:id="@+id/tvTituloDetalle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Título de la película"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/moradologo"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Director -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Director: "
+                android:textStyle="bold"
+                android:textColor="@color/azullogo"/>
+
+            <TextView
+                android:id="@+id/tvDirectorDetalle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nombre Director"
+                android:textColor="@color/black"/>
+        </LinearLayout>
+
+        <!-- Año y Género -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Año: "
+                android:textStyle="bold"
+                android:textColor="@color/azullogo"/>
+
+            <TextView
+                android:id="@+id/tvAnioDetalle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2024"
+                android:textColor="@color/black"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=" | Género: "
+                android:textStyle="bold"
+                android:textColor="@color/azullogo"
+                android:layout_marginStart="16dp"/>
+
+            <TextView
+                android:id="@+id/tvGeneroDetalle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Acción"
+                android:textColor="@color/black"/>
+        </LinearLayout>
+
+        <!-- Calificación -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Calificación: "
+                android:textStyle="bold"
+                android:textColor="@color/azullogo"/>
+
+            <RatingBar
+                android:id="@+id/rbCalificacionDetalle"
+                style="?android:attr/ratingBarStyleSmall"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:numStars="5"
+                android:stepSize="0.5"
+                android:rating="4.5"
+                android:isIndicator="true"
+                android:progressTint="@color/rojologo"
+                android:layout_gravity="center_vertical"
+                android:layout_marginStart="8dp"/>
+
+            <TextView
+                android:id="@+id/tvCalificacionNumero"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="4.5/5"
+                android:textColor="@color/rojologo"
+                android:textStyle="bold"
+                android:layout_marginStart="8dp"
+                android:layout_gravity="center_vertical"/>
+        </LinearLayout>
+
+        <!-- Reseña -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reseña:"
+            android:textStyle="bold"
+            android:textColor="@color/azullogo"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/tvResenaDetalle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Texto de la reseña de la película"
+            android:textColor="@color/black"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Fecha vista -->
+        <TextView
+            android:id="@+id/tvFechaDetalle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fecha: 2024-01-01"
+            android:textSize="12sp"
+            android:textColor="@android:color/darker_gray"
+            android:textStyle="italic"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
+

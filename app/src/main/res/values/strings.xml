@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">A12_AlanBauza</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Mis Películas</string>
+    <string name="nav_header_subtitle">Gestiona tus películas favoritas</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Agregar Película</string>
+    <string name="menu_gallery">Detalles de Películas</string>
+    <string name="menu_slideshow">Slideshow</string>
+</resources>
